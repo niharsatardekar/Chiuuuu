@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>7 Months of Us ❤️ | For Chiuuu</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Hearts -->
+    <div id="hearts-container"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">For Chiuuu ❤️</div>
+
+        <button class="music-btn" id="musicBtn">
+            ♫ Play Music
+        </button>
+    </nav>
+
+    <!-- Background Music -->
+    <audio id="backgroundMusic" autoplay loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <p class="small-heading">A SPECIAL DAY FOR US</p>
+
+        <h1>7 Months of Us</h1>
+
+        <h2>My Dearest Chiuuuuuuuuu ❤️</h2>
+
+        <p class="hero-text">
+            Seven months of love, laughter, silly talks,
+            beautiful memories and countless reasons to smile.
+        </p>
+
+        <button class="main-btn" onclick="scrollToMemories()">
+            Explore Our Memories 💗
+        </button>
+
+        <div class="heart">❤️</div>
+
+    </section>
+
+    <!-- Relationship Counter -->
+    <section class="counter-section">
+
+        <h2>Our Beautiful Journey</h2>
+
+        <p>Every moment with you is special.</p>
+
+        <div class="counter-box">
+            <div>
+                <span id="days">0</span>
+                <p>Days</p>
+            </div>
+
+            <div>
+                <span id="hours">0</span>
+                <p>Hours</p>
+            </div>
+
+            <div>
+                <span id="minutes">0</span>
+                <p>Minutes</p>
+            </div>
+
+            <div>
+                <span id="seconds">0</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+
+        <p class="counter-note">
+            And still counting... ♾️
+        </p>
+
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="gallery-section" id="memories">
+
+        <h2>Our Little World 📸</h2>
+
+        <p class="section-subtitle">
+            Some moments that I wish I could relive again and again.
+        </p>
+
+        <div class="gallery">
+
+            <div class="photo-card">
+                <img src="assets/photos/photo1.jpeg" alt="Our memory 1">
+                <p>My favourite person, always and forever ❤️</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo2.jpeg" alt="Our memory 2">
+                <p>A moment I wish I could relive a thousand times 🥹</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo3.jpeg" alt="Our memory 3">
+                <p>Just you and me 💗</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo4.jpeg" alt="Our memory 4">
+                <p>My favourite view will always be you 🌷</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo6.jpeg" alt="Our memory 4">
+                <p>I never get tired of looking at you 💕</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo7.jpeg" alt="Our memory 4">
+                <p>The little moments with you mean the most 🧿</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo8.jpeg" alt="Our memory 4">
+                <p>One picture, a million beautiful feelings ❤️</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo9.jpeg" alt="Our memory 4">
+                <p>You make ordinary days feel special ✨</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo10.jpeg" alt="Our memory 4">
+                <p>If I could freeze one moment, it would be this one 🥺</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo11.jpeg" alt="Our memory 4">
+                <p>My favourite chapter has you in every page 📖</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo12.jpeg" alt="Our memory 4">
+                <p>Another memory, another reason to adore you 🥹</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="assets/photos/photo13.jpeg" alt="Our memory 4">
+                <p>Just you being you, and me loving every bit of it 🫶</p>
+            </div>
+
+            
+            <div class="photo-card">
+                <img src="assets/photos/photo15.jpeg" alt="Our memory 4">
+                <p>Seven months down, and countless memories to make. Forever us ❤️</p>
+            </div>
+
+
+            
+        </div>
+
+    </section>
+
+    <!-- Relationship Timeline -->
+    <section class="timeline-section">
+
+        <h2>Our Story Together 💌</h2>
+
+        <p class="section-subtitle">
+            From the beginning to seven beautiful months.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 April 2026</span>
+                    <h3>The Beginning ❤️</h3>
+                    <p>The day our little story began. A simple beginning that brought someone truly special into my life.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 May 2026</span>
+                    <h3>One Month Together 🌸</h3>
+                    <p>Our first month was filled with new feelings, endless conversations and little moments that slowly became special to me.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 June 2026</span>
+                    <h3>Two Months 💗</h3>
+                    <p>Two months of getting closer, sharing random thoughts and finding happiness in even the smallest conversations.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 July 2026</span>
+                    <h3>Three Months 🧿</h3>
+                    <p>Three months of silly talks, lovely memories, cute moments and discovering more reasons to be happy together.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 August 2026</span>
+                    <h3>Four Months 🥹</h3>
+                    <p>Four months of your cute nakhre, little gussa and countless moments that made our bond even more special.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 September 2026</span>
+                    <h3>Five Months 💕</h3>
+                    <p>Five months of understanding, trust, laughter and learning to be there for each other through every little moment.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 October 2026</span>
+                    <h3>Six Months ❤️</h3>
+                    <p>Half a year of having you in my life. From daily updates and random conversations to all our little memories, you have made my ordinary days so much more beautiful.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span>29 November 2026</span>
+                    <h3>Seven Months! 🎀</h3>
+                    <p>Seven beautiful months together, and I still feel lucky to have you. Here's to more conversations, more laughter, more memories and many more chapters of our story. ❤️</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Love Letter -->
+    <section class="letter-section">
+
+        <h2>A Little Letter For You 💌</h2>
+
+        <div class="letter-card">
+
+            <h3>My Januuu ❤️</h3>
+
+            <p>
+                Happy 7 months to us, my love! 🥹❤️
+            </p>
+
+            <p>
+                Seven months already and honestly yawrrrr sometimes I wonder how someone could become such an important part of my everyday life. I never imagined that one person could make my ordinary days feel this special. From sharing daily updates to talking about the most random things, our silly conversations and little moments have become my favourite part of every day.
+            </p>
+
+            <p>
+                I love all our little moments. Your cute little antics, your anger, your random talks and all those times when we don't even have anything important to discuss but still find reasons to keep talking. Sometimes we may take a little time to understand each other and sometimes misunderstandings happen too, but I never want us to stop making efforts to understand one another.
+            </p>
+
+            <p>
+               And there's one more thing I genuinely want to say sorry for. I'm sorry for all those times when my overthinking, immaturity or overreactions have hurt you, even when that was never my intention. Sometimes I let my thoughts take control of me, react without understanding the whole situation and end up making you feel bad. I know that having good intentions doesn't make my actions right, and I don't want you to keep getting hurt because of things I could have handled more maturely. You deserve patience, understanding and respect, even during difficult moments. I'm not saying I'll become perfect overnight, but I genuinely want to work on myself, understand things better and be more careful with your feelings. I never want you to feel that your emotions don't matter to me, because they do, more than you know. I'm truly sorry Swetuu for every time I've made you feel bad . ❤️
+
+            <p>
+                And Chiuuu thank you for giving this silly boy a chance and allowing him to become a part of your life. Maybe you don't realise how special you are to me, but you genuinely are. My day feels incomplete without talking to you, and even a small message from you can make my mood better. I feel lucky to have someone with whom I can share my random thoughts, be myself and create so many beautiful memories.
+            </p>
+
+            <p>
+                I often find myself imagining our future and all the little things we still have to experience together. Not because I expect everything to be perfect, but because I look forward to growing together. More silly conversations, more laughter, more memories, more understanding and many more months of being there for each other. I want us to keep discovering new things about one another and never stop making each other feel valued and appreciated.
+            </p>
+
+            <p>
+                Thank you for these seven beautiful months, for being yourself, for all the smiles, for tolerating this silly boy and for being such a special part of my life. I hope our little story continues to become more beautiful with every passing month. No matter how much time passes, I never want us to lose the comfort, happiness and connection that make us who we are.
+            </p>
+
+            <h3 class="letter-ending">
+                Forever your Niharrrrrrr ❤️
+            </h3>
+
+        </div>
+
+    </section>
+
+    <!-- Surprise Section -->
+    <section class="surprise-section">
+
+        <h2>One Last Surprise! 🎁</h2>
+
+        <p>I have something special for you.</p>
+
+        <button class="main-btn" id="surpriseBtn">
+            Open Your Surprise ❤️
+        </button>
+
+    </section>
+
+    <!-- Surprise Popup -->
+    <div class="popup" id="surprisePopup">
+
+        <div class="popup-content">
+
+            <button class="close-btn" id="closePopup">×</button>
+
+            <div class="popup-heart">💗</div>
+
+            <h2>Hey, My Love!</h2>
+
+            <p>
+                Out of all the beautiful things in this world,
+                getting to know you is one of my favourites.
+            </p>
+
+            <p>
+                Seven months, countless memories,
+                and one special person I am grateful for.
+            </p>
+
+            <h3>Happy 7 Months, My Love! ❤️</h3>
+
+            <p>With love, your Niluuuuu 🥹</p>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        Made with lots of love, just for Chiuuuuuu ❤️
+        <p>29 April 2026 — Our forever story ♾️</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
